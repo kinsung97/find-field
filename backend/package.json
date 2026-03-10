@@ -1,0 +1,19 @@
+{
+  "name": "sports-finder-backend",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "运动场地查找器后端服务",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js"
+  },
+  "keywords": ["sports", "venue", "amap"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "dotenv": "^17.3.1",
+    "express": "^5.2.1"
+  }
+}

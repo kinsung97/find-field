@@ -1,0 +1,6 @@
+# 复制此文件为 .env 并填入你的 API Key
+.env
+node_modules
+dist
+.DS_Store
+*.local

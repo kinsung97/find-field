@@ -1,0 +1,59 @@
+.sport-selector {
+  display: flex;
+  gap: 12px;
+  padding: 16px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  margin-bottom: 16px;
+}
+
+.sport-btn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 24px;
+  border: 2px solid #e0e0e0;
+  background: white;
+  border-radius: 24px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-size: 16px;
+  font-weight: 500;
+  color: #666;
+}
+
+.sport-btn:hover {
+  border-color: #1890ff;
+  color: #1890ff;
+  transform: translateY(-2px);
+}
+
+.sport-btn.active {
+  background: #1890ff;
+  border-color: #1890ff;
+  color: white;
+  box-shadow: 0 4px 12px rgba(24, 144, 255, 0.3);
+}
+
+.sport-icon {
+  font-size: 20px;
+}
+
+.sport-name {
+  font-size: 15px;
+  font-weight: 600;
+}
+
+@media (max-width: 600px) {
+  .sport-selector {
+    flex-direction: column;
+    padding: 12px;
+  }
+
+  .sport-btn {
+    width: 100%;
+    justify-content: center;
+    padding: 12px 16px;
+  }
+}
