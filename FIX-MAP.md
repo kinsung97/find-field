@@ -67,7 +67,7 @@ http://localhost:5173/test-map.html
 
 在浏览器打开这个链接测试：
 ```
-https://restapi.amap.com/v3/staticMap?location=116.4800,39.9077&zoom=13&size=400*400&key=55e45a29e2fc3af5ea7ab98a0f5d0704
+https://restapi.amap.com/v3/staticMap?location=116.4800,39.9077&zoom=13&size=400*400&key=YOUR_AMAP_KEY_HERE
 ```
 
 - ✅ 能看到地图图片 → 网络正常

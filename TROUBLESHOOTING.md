@@ -101,7 +101,7 @@
 **测试方法：**
 在浏览器中打开：
 ```
-https://restapi.amap.com/v3/staticMap?location=116.4800,39.9077&zoom=13&size=400*400&key=55e45a29e2fc3af5ea7ab98a0f5d0704
+https://restapi.amap.com/v3/staticMap?location=116.4800,39.9077&zoom=13&size=400*400&key=YOUR_AMAP_KEY_HERE
 ```
 
 如果能看到地图图片，说明网络正常。
@@ -167,7 +167,7 @@ npm run dev
 ## ❓ 仍然无法解决？
 
 ### 检查清单：
-- [ ] API Key 是否正确（55e45a29e2fc3af5ea7ab98a0f5d0704）
+- [ ] API Key 是否正确（YOUR_AMAP_KEY_HERE）
 - [ ] 白名单是否设置（localhost）
 - [ ] 网络是否通畅
 - [ ] 浏览器控制台是否有错误

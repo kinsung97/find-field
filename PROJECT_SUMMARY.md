@@ -35,7 +35,7 @@ sports-finder/
 - ✅ 美观的 UI 界面
 
 ### 3. API 配置
-- ✅ 已配置你的高德地图 API Key：`55e45a29e2fc3af5ea7ab98a0f5d0704`
+- ✅ 已配置你的高德地图 API Key：`YOUR_AMAP_KEY_HERE`
 - ✅ 前端和后端都已配置
 
 ## 🚀 立即启动

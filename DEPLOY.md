@@ -43,7 +43,7 @@ vercel --prod
 ### 4. 添加环境变量
 点击 "Environment Variables"，添加：
 - Name: `VITE_AMAP_KEY`
-- Value: `55e45a29e2fc3af5ea7ab98a0f5d0704`
+- Value: `YOUR_AMAP_KEY_HERE`
 
 ### 5. 部署
 点击 "Deploy"

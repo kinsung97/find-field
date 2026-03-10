@@ -2,7 +2,7 @@
 
 ## 第一步：获取高德地图 API Key（已完成✅）
 
-你的 API Key 已配置：`55e45a29e2fc3af5ea7ab98a0f5d0704`
+你的 API Key 已配置：`YOUR_AMAP_KEY_HERE`
 
 ### 重要提醒：设置 API Key 白名单！
 
